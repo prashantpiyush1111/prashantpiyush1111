@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header.svg">
   <source media="(prefers-color-scheme: light)" srcset="header.svg">
-  <img alt="Prashant Maurya — Aspiring Developer" src="header.svg" width="100%">
+  <img alt="Prashant Maurya - Aspiring Developer" src="header.svg" width="100%">
 </picture>
 
 <br/>
